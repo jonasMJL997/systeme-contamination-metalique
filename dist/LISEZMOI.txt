@@ -1,0 +1,106 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║       SYSTÈME DE CONTRÔLE DE LA CONTAMINATION MÉTALLIQUE                   ║
+║                                                                             ║
+║  Exécutable autonome pour Windows (sans installation de Python requise)    ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+📋 FICHIER D'APPLICATION
+─────────────────────────────────────────────────────────────────────────────
+  SystemeContaminationMetallique.exe
+  Taille : 35 MB
+  Créé : 2026-05-25
+
+
+🚀 COMMENT LANCER L'APPLICATION
+─────────────────────────────────────────────────────────────────────────────
+  Double-cliquez simplement sur :
+    SystemeContaminationMetallique.exe
+
+  ✓ Aucune installation n'est requise
+  ✓ Aucune dépendance à installer
+  ✓ Fonctionne sur tout PC Windows 64-bit
+  ✓ La première démarrage peut être lente (extraction des fichiers en mémoire)
+
+
+💻 CONFIGURATION REQUISE
+─────────────────────────────────────────────────────────────────────────────
+  • Windows 10 ou Windows 11 (64-bit)
+  • Environ 150 MB d'espace libre sur le disque dur (fichier + données temporaires)
+  • Affichage de 1024×600 minimum recommandé
+
+
+📊 FONCTIONNALITÉS
+─────────────────────────────────────────────────────────────────────────────
+  ✓ Enregistrement des analyses de terrain
+  ✓ Calcul automatique des indices de pollution (IP, FC, Igéo)
+  ✓ Comparaison aux normes OMS et RDC
+  ✓ Visualisation graphique (concentrations, indices, cartes)
+  ✓ Génération de rapports PDF
+  ✓ Gestion des sites d'échantillonnage
+  ✓ Base de données SQLite intégrée
+
+
+🔧 PREMIERS PAS
+─────────────────────────────────────────────────────────────────────────────
+  1. Lancer l'application (double-clic)
+  2. Attendre l'écran d'accueil bleu (2-3 secondes)
+  3. La fenêtre principale s'ouvre avec 4 onglets :
+     • Tableau de bord   – statistiques globales
+     • Analyses          – liste et résultats détaillés
+     • Sites             – gestion des points d'échantillonnage
+     • À propos          – informations et normes
+
+  4. Cliquer sur "+ Nouvelle analyse" pour enregistrer des données
+  5. Les résultats apparaissent en code couleur :
+     🟢 VERT    – Normal (dans les normes)
+     🟠 ORANGE  – Attention (pollution modérée)
+     🔴 ROUGE   – Danger (pollution élevée)
+
+
+📁 STOCKAGE DES DONNÉES
+─────────────────────────────────────────────────────────────────────────────
+  Les données sont stockées dans un fichier de base de données SQLite :
+    %APPDATA%\SystemeContaminationMetallique\data\contamination.db
+
+  Ce fichier est PERSISTANT entre les redémarrages de l'application.
+  Sauvegardez-le régulièrement pour ne pas perdre vos données !
+
+
+⚠️  REMARQUES IMPORTANTES
+─────────────────────────────────────────────────────────────────────────────
+  • Cet exécutable contient Python et toutes les dépendances intégrées (35 MB)
+  • La première démarrage peut être lente
+  • Les antivirus peuvent ralentir l'extraction (c'est normal, soyez patient)
+  • Ne déplacez pas le fichier .exe vers un dossier en réseau (lecturité d'accès)
+
+
+🆘 EN CAS DE PROBLÈME
+─────────────────────────────────────────────────────────────────────────────
+  Si l'application ne se lance pas :
+  1. Vérifiez que vous avez Windows 10/11 64-bit
+  2. Redémarrez votre ordinateur
+  3. Essayez en tant qu'administrateur (clic droit → Exécuter en tant qu'admin)
+  4. Vérifiez que votre antivirus n'empêche pas le lancement
+
+
+📚 DOCUMENTATION SCIENTIFIQUE
+─────────────────────────────────────────────────────────────────────────────
+  Formules utilisées :
+    • Indice de Pollution (IP)      = Ci / Ni           [Hakanson, 1980]
+    • Facteur de Contamination (FC) = C_métal / C_fond  [Hakanson, 1980]
+    • Indice de Géoaccumulation     = log₂(Cn/1.5·Bn)  [Muller, 1969]
+
+  Métaux analysés :
+    Cu (Cuivre)  |  Co (Cobalt)  |  Zn (Zinc)  |  Pb (Plomb)  |  As (Arsenic)
+
+  Normes appliquées : OMS 2022 (eau de boisson) + directives RDC (sols)
+
+
+✅ VERSION
+─────────────────────────────────────────────────────────────────────────────
+  Générée : 2026-05-25
+  Python 3.12 + Tkinter + SQLite + Matplotlib + ReportLab
+  Licence : Utilisation libre pour fins éducatives et scientifiques
+
+
+═══════════════════════════════════════════════════════════════════════════════
